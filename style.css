@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+.container{
+    max-width: 1360px;
+    margin: 0 auto;
+}
+.basket{
+    width: 1360px;
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.name{ 
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(0, 0, 0, 1);
+}
+.price{
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+text-align: right;
+}
+.navbar{
+    width: 1360px;
+  align-items: center;
+    display: flex;
+   justify-content: space-between;
+   padding-bottom: 10px;
+}
+.orange{
+    width: 1360px;
+height: 30px;
+background-color: rgba(255, 122, 0, 1);
+color: white;
+text-align: center;
+}
+.nav_input{
+    width: 320px;
+height: 24px;
+padding-top: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-left: 12px;
+gap: 10px;
+border-radius: 8px;
+border:none;
+background-color: rgba(242, 240, 243, 1);
+}
